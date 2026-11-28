@@ -18,6 +18,8 @@ Details and install steps are in [tools.md](tools.md).
 | Short clips from a long video or podcast | ig-repurpose for the plan, hyperframes to cut | |
 | Avatars, music videos, stories | [awesome list](references/awesome-claude-video-skills.md) | Higgsfield (paid) |
 
+For the whole Instagram flow, see [instagram-automation.md](instagram-automation.md).
+
 ## Basic order
 
 1. Brief: goal, audience, length, aspect ratio.

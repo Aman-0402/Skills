@@ -23,9 +23,8 @@
 | Current library docs | Context7 | [note](references/context7.md) |
 | Test in a browser | playwright-cli | [note](references/playwright-cli.md) |
 | Page speed and SEO | Lighthouse; SEO, AEO and GEO rules | [Lighthouse](references/lighthouse.md), [SEO](references/feedback-seo-aeo-geo.md) |
-| Make or edit a video | See the separate `video-toolkit/` folder | |
+| Make or edit a video, or automate Instagram videos | See the separate `video-toolkit/` folder | |
 | Useful websites, including free AI voice | See the separate `website-list/` folder | |
-| Automate Instagram | Drafting, scheduling and replies workflow | [guide](instagram-automation.md) |
 | Instagram content | ig-* skills for drafts; post by hand | [skills](skills.md), [note](references/instagram-agent-skill.md) |
 | Slides and graphics | Gamma, Canva, Brightdeck, SlidesGPT | [connectors](mcp.md) |
 | Deploy | Vercel connector | [connectors](mcp.md) |

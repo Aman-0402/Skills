@@ -12,7 +12,6 @@ Reference for the plugins, skills, MCP servers and tools that help Claude on a p
 
 - [INDEX.md](INDEX.md): task to tool
 - [website-checklist.md](website-checklist.md): what to check when building a website or app
-- [instagram-automation.md](instagram-automation.md): how to automate Instagram safely
 - [plugins.md](plugins.md): plugins
 - [skills.md](skills.md): skills
 - [mcp.md](mcp.md): MCP servers and connectors

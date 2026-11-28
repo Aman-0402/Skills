@@ -10,6 +10,7 @@ Status: planned, not yet started.
 | 2. Script | Hook, script, on-screen text, beats | `ig-reel` | Drafted for you, you approve |
 | 3. Create | Record, or generate footage and voiceover | Your camera, `hyperframes`, `media-use`, Speechma, Higgsfield (paid) | Partly |
 | 4. Edit | Cuts, captions, titles, music, 9:16 export | `hyperframes`, `hyperframes-registry` | Mostly, you check the result |
+| 4b. Sound effects | Whooshes, hits and clicks on the right frames | [Real SFX, earshot, Openverse](references/sound-design.md) | Mostly, you listen and check |
 | 5. Caption | Post text and hashtags | `ig-caption` | Drafted for you |
 | 6. Post | Schedule the finished video | Meta Business Suite or the Instagram app; PostZen optional | Automated once scheduled |
 | 7. Review | Learn from the results | `ig-audit` | Analyzed for you |

@@ -14,6 +14,8 @@ Details and install steps are in [tools.md](tools.md).
 | Video written as React code | `remotion:*` skills | video-shotcraft |
 | Music, sound, voiceover, transcripts | media-use | Speechma website |
 | Free images and sound to reuse | Openverse website | media-use |
+| Sound effects on exact frames | [Real SFX](references/sound-design.md) | media-use |
+| Create a new sound effect from words | [earshot](references/sound-design.md) | |
 | AI-generated clips from a prompt or image | Higgsfield (paid) | |
 | Short reel script and caption | ig-reel, ig-caption | |
 | Short clips from a long video or podcast | ig-repurpose for the plan, hyperframes to cut | |

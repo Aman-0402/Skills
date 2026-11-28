@@ -49,6 +49,10 @@ AI voiceover in a browser, with free core tools and no account: https://speechma
 
 Search for openly licensed images and audio to use as visuals, music or sound effects: https://openverse.org. Check each file's license at its source, give credit where required, and confirm commercial use and editing are allowed. Openverse says it does not verify licenses.
 
+## Sound effects
+
+Real SFX places sounds on exact frames, and earshot creates them in code. See [sound design](references/sound-design.md) for licenses, requirements and install steps.
+
 ## Script and social help
 
 `ig-reel`, `ig-caption` and `ig-repurpose` write reel scripts, captions and clip plans. Source: https://github.com/Jakeschincariol/instagram-agent-skill. Install: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent`.

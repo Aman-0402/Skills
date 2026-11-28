@@ -39,6 +39,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-29
 
+- Added a sound design note (Openverse, Real SFX, earshot) to the video toolkit and the Instagram flow. This identifies the "realSFX" project: `Clipwing/skills`. Nothing was installed.
 - Added Openverse (openly licensed images and audio) to the website list and video toolkit.
 - Searched for a "realSFX" GitHub project and found none by that name. Waiting for a link.
 - Instagram videos: chose AI voiceover over visuals, with the user scheduling posts. Topic still needed.

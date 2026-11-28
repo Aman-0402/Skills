@@ -41,6 +41,10 @@ Video written as React code. `remotion:*` skills appeared in sessions on the sou
 
 AI generation of images, video and audio. It is a claude.ai connector: connect it in claude.ai connector settings. It uses account credits, so check the cost before generating.
 
+## Speechma (website)
+
+AI voiceover in a browser, with free core tools and no account: https://speechma.com. By the site's own terms, commercial use is allowed if you have the rights to your input. Text to speech takes up to 2,000 characters per conversion. Clone only your own voice or one you have clear permission to use, and do not submit private text. Not tested.
+
 ## Script and social help
 
 `ig-reel`, `ig-caption` and `ig-repurpose` write reel scripts, captions and clip plans. Source and install: `unverified`.

@@ -24,6 +24,7 @@
 | Test in a browser | playwright-cli | [note](references/playwright-cli.md) |
 | Page speed and SEO | Lighthouse; SEO, AEO and GEO rules | [Lighthouse](references/lighthouse.md), [SEO](references/feedback-seo-aeo-geo.md) |
 | Make or edit a video | See the separate `video-toolkit/` folder | |
+| Useful websites, including free AI voice | See the separate `website-list/` folder | |
 | Instagram content | ig-* skills | [skills](skills.md) |
 | Slides and graphics | Gamma, Canva, Brightdeck, SlidesGPT | [connectors](mcp.md) |
 | Deploy | Vercel connector | [connectors](mcp.md) |

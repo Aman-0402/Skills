@@ -42,7 +42,7 @@ Source: https://github.com/JuliusBrussee/caveman. Install with the caveman plugi
 
 ## Instagram content
 
-Source and install: `unverified`.
+Likely source: the [Instagram agent skill](references/instagram-agent-skill.md) project or the repository it was forked from. The names match, but the installed copies have not been compared with either, so the source is `unverified`. Post, reply and send messages by hand.
 
 | Skill | What it does and when to use it |
 |---|---|

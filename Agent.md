@@ -38,6 +38,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-28
 
+- Added a "Legal and privacy before launch" section to the website checklist: age check, Google Fonts, session replay and email unsubscribe.
 - Marked the Instagram skills' source as confirmed (`Jakeschincariol/instagram-agent-skill`) in the Claude and video toolkits, with the user's approval.
 - Added this file with the repository rules and work log. `CLAUDE.md` now imports it.
 - Compared the installed Instagram skills with `Jakeschincariol/instagram-agent-skill`: all 22 files under `skills/` are identical. A GitHub search showed it had the most stars among the results.

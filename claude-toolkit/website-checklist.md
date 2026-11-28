@@ -182,6 +182,20 @@ When needed:
 - [ ] Structured logging
 - [ ] Distributed tracing
 
+## Legal and privacy before launch
+
+Check these four even before the first sale. Laws differ by country and by who your users are, so confirm what applies, with legal advice when it matters. This is not legal advice.
+
+Core:
+
+- [ ] Age check at sign-up: decide the minimum age, ask in a neutral way, and block or get verified parental consent for younger users. The age limit varies (for example COPPA in the US covers under 13, GDPR consent defaults to 16, and India's DPDP Act treats under 18 as a child)
+- [ ] Google Fonts: self-host the font files so visitors' IP addresses are not sent to Google (a German court ruled against remote loading without consent)
+
+When needed:
+
+- [ ] Session replay in analytics: if used, get consent before recording where required, mask form fields and personal data, and say so in the privacy policy
+- [ ] Unsubscribe link in emails: in every marketing email, working without a login, and honored promptly
+
 ## User experience
 
 Core:

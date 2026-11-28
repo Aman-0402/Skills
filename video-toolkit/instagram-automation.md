@@ -16,7 +16,12 @@ Status: planned, not yet started.
 
 See [GUIDE.md](GUIDE.md) and [tools.md](tools.md) for the video tools.
 
-**Decision still open:** scheduling the post yourself (current choice), or letting a tool such as PostZen publish after your approval. PostZen needs account access; see its risks below.
+## Decisions (2026-11-29)
+
+- **Video style:** AI voiceover over visuals.
+- **Posting:** the account owner schedules each video. No third-party publishing tool.
+- **First step:** take one short test video through the whole flow before automating more.
+- **Still needed:** topic or niche.
 
 Drafting, scheduling and some replies can be automated safely. **Do not use bots that auto-follow, like or comment**, or tools that log in as you outside Instagram's official sign-in. They can get the account restricted.
 

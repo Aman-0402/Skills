@@ -39,6 +39,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-29
 
+- Instagram videos: chose AI voiceover over visuals, with the user scheduling posts. Topic still needed.
 - Moved the Instagram guide to the video toolkit and extended it to the full flow: create, edit, post, automate.
 - Saved the Instagram automation guide in the Claude toolkit and listed it as an open item.
 

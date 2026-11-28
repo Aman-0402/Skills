@@ -1,11 +1,24 @@
 ---
 name: reference-instagram-agent-skill
-description: "Instagram agent skill (postzen-dev): 14 skills for Instagram content; writing works on its own, publishing needs a PostZen account"
+description: "Instagram agent skill: 13 content skills from Jakeschincariol, plus a 14-skill PostZen fork that adds publishing"
 ---
 
-A set of 14 skills for running an Instagram account.
+Skills for running an Instagram account.
 
-Repo: https://github.com/postzen-dev/instagram-agent-skill (MIT, a fork of `Jakeschincariol/instagram-agent-skill`)
+## Installed version
+
+https://github.com/Jakeschincariol/instagram-agent-skill (MIT): 13 skills, no signup or API key. The skills write; you post. Source confirmed 2026-11-28 by comparing files.
+
+Install in Claude Code:
+
+```
+/plugin marketplace add Jakeschincariol/instagram-agent-skill
+/plugin install instagram-agent
+```
+
+## PostZen fork
+
+https://github.com/postzen-dev/instagram-agent-skill (MIT): 14 skills, adds `ig-publish`. The rest of this note about PostZen and installing refers to this fork.
 
 ## Preferred way of working here
 
@@ -25,7 +38,7 @@ Publishing, scheduling, replies, comment-to-DM automations and analytics.
 - It needs a Business or Creator account. Switching makes a private account public.
 - Approval before posting is the project's claim and was not checked.
 
-## Install
+## Install the fork
 
 ```
 git clone https://github.com/postzen-dev/instagram-agent-skill.git

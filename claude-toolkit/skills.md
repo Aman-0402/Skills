@@ -42,7 +42,9 @@ Source: https://github.com/JuliusBrussee/caveman. Install with the caveman plugi
 
 ## Instagram content
 
-Likely source: the [Instagram agent skill](references/instagram-agent-skill.md) project or the repository it was forked from. The names match, but the installed copies have not been compared with either, so the source is `unverified`. Post, reply and send messages by hand.
+Source: https://github.com/Jakeschincariol/instagram-agent-skill (MIT). Confirmed 2026-11-28: the 22 files under its `skills/` folder were identical to the installed copies. Post, reply and send messages by hand. See the [note](references/instagram-agent-skill.md).
+
+Install: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent`
 
 | Skill | What it does and when to use it |
 |---|---|

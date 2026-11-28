@@ -32,13 +32,13 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ## Open items
 
-- The Instagram skills are still marked `unverified` in `claude-toolkit/skills.md`. Their source is now confirmed (see the log); the user has not yet approved the update.
 - `docs/` does not cover anything added after the first version of the Claude toolkit.
 
 ## Log
 
 ### 2026-11-28
 
+- Marked the Instagram skills' source as confirmed (`Jakeschincariol/instagram-agent-skill`) in the Claude and video toolkits, with the user's approval.
 - Added this file with the repository rules and work log. `CLAUDE.md` now imports it.
 - Compared the installed Instagram skills with `Jakeschincariol/instagram-agent-skill`: all 22 files under `skills/` are identical. A GitHub search showed it had the most stars among the results.
 - Added a note on `postzen-dev/instagram-agent-skill`. The user posts, replies and messages by hand; PostZen is not set up. (`31fb03c`)

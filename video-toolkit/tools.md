@@ -47,7 +47,7 @@ AI voiceover in a browser, with free core tools and no account: https://speechma
 
 ## Script and social help
 
-`ig-reel`, `ig-caption` and `ig-repurpose` write reel scripts, captions and clip plans. Source and install: `unverified`.
+`ig-reel`, `ig-caption` and `ig-repurpose` write reel scripts, captions and clip plans. Source: https://github.com/Jakeschincariol/instagram-agent-skill. Install: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent`.
 
 ## More options
 

@@ -40,6 +40,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-29
 
+- Installed earshot, Real SFX and a pinned edge-tts in the local video project, in their own Python environment. Tested voice, sound generation, sound placement and a video render. Listening models were not installed.
 - Reviewed the user's separate local video project. It already has approved Hinglish voices, so the recommended voiceover is now `edge-tts` (Swara, Madhur). Added a copy of the video toolkit to that project.
 - Saved the video language preference (Hinglish first) and a recommended video setup in the video toolkit.
 - Decision: collect all tools and ideas first, then start the work.

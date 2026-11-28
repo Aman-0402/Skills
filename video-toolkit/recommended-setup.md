@@ -1,6 +1,6 @@
 # Recommended setup for Instagram videos
 
-Recommended 2026-11-29. Not yet tested end to end.
+Recommended 2026-11-29. The full flow is not yet tested end to end.
 
 ## Language
 
@@ -27,7 +27,7 @@ Recommended 2026-11-29. Not yet tested end to end.
 | Voiceover | `edge-tts`: `hi-IN-SwaraNeural` (woman) or `hi-IN-MadhurNeural` (man), already approved by ear | Record your own voice; Speechma to try other voices |
 | Visuals | Animated text and your own screenshots | Openverse images |
 | Edit and captions | `hyperframes` | video-shotcraft for product promos |
-| Sound effects | earshot (install first) | Openverse sounds |
+| Sound effects | earshot for whooshes and foley; Real SFX for interface sounds on exact frames | Openverse sounds |
 | Post caption | `ig-caption` | |
 | Schedule | Meta Business Suite or the Instagram app | |
 | Review | `ig-audit` | |
@@ -36,7 +36,7 @@ Recommended 2026-11-29. Not yet tested end to end.
 
 - **Higgsfield:** paid. Add it only if a video needs generated footage.
 - **PostZen:** not needed when you schedule posts yourself.
-- **Real SFX:** needs your own sound library for most sounds, and no license is shown.
+- **Real SFX whooshes and hits:** these need your own recorded sound library. Interface sounds work without one.
 
 ## Before publishing
 

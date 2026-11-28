@@ -3,7 +3,7 @@ name: reference-sound-design
 description: "Free sound effect tools for Claude-made videos: Openverse, Real SFX and earshot"
 ---
 
-Sound effects make a short video feel finished. Checked 2026-11-29 from repositories and documentation; none of these were installed or tested.
+Sound effects make a short video feel finished. Checked 2026-11-29. Real SFX and earshot were installed in one local video project and passed a basic test there; elsewhere, use the install steps below.
 
 | Need | Use |
 |---|---|
@@ -22,7 +22,7 @@ A Claude Code skill by Clipwing that finds the moments in a video, places sounds
 - Source: https://github.com/Clipwing/skills/tree/main/skills/real-sfx
 - Sounds: only 78 interface sounds are included, through uisfx (CC0). **Whooshes, hits, risers and other recorded sounds need your own sound library.** The skill suggests Freesound (CC0 filter), Sonniss GDC bundles, Mixkit and Pixabay; read each license.
 - Needs: Python 3.9 or newer, numpy, scipy and FFmpeg.
-- License: GitHub detects no license for the repository, so check the terms before relying on it.
+- License: GitHub detects no license file. The skill's README says the scripts are MIT and the uisfx sounds CC0.
 - The agent cannot hear. Listen to the result yourself.
 - Install: copy the whole `skills/real-sfx` folder into `.claude/skills/real-sfx/`.
 

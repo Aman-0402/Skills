@@ -8,7 +8,8 @@ Recommended 2026-11-29. Not yet tested end to end.
 
 - Write natural spoken Hinglish in Roman script, keeping common tech words in English.
 - Example: "Aapka app launch hone se pehle ye 4 cheezein check karo."
-- For the voiceover, test one short line first. If a voice mispronounces Hindi words, try writing those words in Devanagari for the voice only, and keep captions in Roman script.
+- For the `edge-tts` voiceover, write Hindi words in Devanagari and leave English words in English, for the voice script only. Respell short forms the voice misreads.
+- Do not change an approved voice, rate or pitch without offering sample files to listen to.
 
 ## Default format
 
@@ -23,7 +24,7 @@ Recommended 2026-11-29. Not yet tested end to end.
 |---|---|---|
 | Plan | `ig-plan` | `ig-viral` for ideas |
 | Script | `ig-reel` | |
-| Voiceover | Speechma, with a Hindi or Indian English voice | Record your own voice |
+| Voiceover | `edge-tts`: `hi-IN-SwaraNeural` (woman) or `hi-IN-MadhurNeural` (man), already approved by ear | Record your own voice; Speechma to try other voices |
 | Visuals | Animated text and your own screenshots | Openverse images |
 | Edit and captions | `hyperframes` | video-shotcraft for product promos |
 | Sound effects | earshot (install first) | Openverse sounds |

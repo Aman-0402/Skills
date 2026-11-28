@@ -45,6 +45,10 @@ AI generation of images, video and audio. It is a claude.ai connector: connect i
 
 AI voiceover in a browser, with free core tools and no account: https://speechma.com. By the site's own terms, commercial use is allowed if you have the rights to your input. Text to speech takes up to 2,000 characters per conversion. Clone only your own voice or one you have clear permission to use, and do not submit private text. Not tested.
 
+## Openverse (website)
+
+Search for openly licensed images and audio to use as visuals, music or sound effects: https://openverse.org. Check each file's license at its source, give credit where required, and confirm commercial use and editing are allowed. Openverse says it does not verify licenses.
+
 ## Script and social help
 
 `ig-reel`, `ig-caption` and `ig-repurpose` write reel scripts, captions and clip plans. Source: https://github.com/Jakeschincariol/instagram-agent-skill. Install: `/plugin marketplace add Jakeschincariol/instagram-agent-skill` then `/plugin install instagram-agent`.

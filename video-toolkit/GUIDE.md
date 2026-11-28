@@ -13,6 +13,7 @@ Details and install steps are in [tools.md](tools.md).
 | Motion graphics | hyperframes | motion-skills (from the awesome list) |
 | Video written as React code | `remotion:*` skills | video-shotcraft |
 | Music, sound, voiceover, transcripts | media-use | Speechma website |
+| Free images and sound to reuse | Openverse website | media-use |
 | AI-generated clips from a prompt or image | Higgsfield (paid) | |
 | Short reel script and caption | ig-reel, ig-caption | |
 | Short clips from a long video or podcast | ig-repurpose for the plan, hyperframes to cut | |

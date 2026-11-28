@@ -23,6 +23,23 @@ Find your need, then open the site's details in [websites.md](websites.md).
 
 **Tip:** text to speech takes up to 2,000 characters at a time (1,000 for some voices), so split long scripts.
 
+## Openverse
+
+[openverse.org](https://openverse.org)
+
+**Use it when you need:**
+
+- Free-to-reuse images for a video, reel, website or presentation
+- Music or sound effects with an open license
+
+**Do not use it when:**
+
+- You cannot give credit where the license requires it
+- The license on the original source does not allow your use, such as commercial use or editing
+- You need video clips
+
+**Tip:** save each file's title, creator, source link and license when you download it.
+
 ## Adding a website
 
 1. Add its details to [websites.md](websites.md).

@@ -1,0 +1,45 @@
+# Recommended setup for Instagram videos
+
+Recommended 2026-11-29. Not yet tested end to end.
+
+## Language
+
+**Hinglish by default**, preferred over pure Hindi or pure English. Applies to scripts, voiceover, on-screen text and captions.
+
+- Write natural spoken Hinglish in Roman script, keeping common tech words in English.
+- Example: "Aapka app launch hone se pehle ye 4 cheezein check karo."
+- For the voiceover, test one short line first. If a voice mispronounces Hindi words, try writing those words in Devanagari for the voice only, and keep captions in Roman script.
+
+## Default format
+
+- Vertical 9:16, about 30 seconds.
+- AI voiceover over visuals.
+- About 3 videos a week to start.
+- The account owner schedules each post.
+
+## Tools to use
+
+| Step | First choice | Backup |
+|---|---|---|
+| Plan | `ig-plan` | `ig-viral` for ideas |
+| Script | `ig-reel` | |
+| Voiceover | Speechma, with a Hindi or Indian English voice | Record your own voice |
+| Visuals | Animated text and your own screenshots | Openverse images |
+| Edit and captions | `hyperframes` | video-shotcraft for product promos |
+| Sound effects | earshot (install first) | Openverse sounds |
+| Post caption | `ig-caption` | |
+| Schedule | Meta Business Suite or the Instagram app | |
+| Review | `ig-audit` | |
+
+## Skip for now
+
+- **Higgsfield:** paid. Add it only if a video needs generated footage.
+- **PostZen:** not needed when you schedule posts yourself.
+- **Real SFX:** needs your own sound library for most sounds, and no license is shown.
+
+## Before publishing
+
+- [ ] Listen to the full voiceover for wrong pronunciation
+- [ ] Check captions against the audio
+- [ ] Confirm the license and credit for every image and sound
+- [ ] Verify any factual or legal claim in the script

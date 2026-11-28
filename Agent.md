@@ -40,6 +40,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-29
 
+- Saved the video language preference (Hinglish first) and a recommended video setup in the video toolkit.
 - Decision: collect all tools and ideas first, then start the work.
 - Added a sound design note (Openverse, Real SFX, earshot) to the video toolkit and the Instagram flow. This identifies the "realSFX" project: `Clipwing/skills`. Nothing was installed.
 - Added Openverse (openly licensed images and audio) to the website list and video toolkit.

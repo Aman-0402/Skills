@@ -9,6 +9,7 @@ Reference for generating and editing video with Claude.
 
 ## Files
 
+- [recommended-setup.md](recommended-setup.md): default language, format and tools
 - [GUIDE.md](GUIDE.md): which tool for which video
 - [tools.md](tools.md): skills and services, with install steps
 - [instagram-automation.md](instagram-automation.md): create, edit, post and automate Instagram videos

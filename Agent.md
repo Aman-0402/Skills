@@ -32,9 +32,14 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ## Open items
 
+- Instagram automation: to be worked on. Needs the user's niche, audience, posts per week and goal. See `claude-toolkit/instagram-automation.md`.
 - `docs/` does not cover anything added after the first version of the Claude toolkit.
 
 ## Log
+
+### 2026-11-29
+
+- Saved the Instagram automation guide in the Claude toolkit and listed it as an open item.
 
 ### 2026-11-28
 

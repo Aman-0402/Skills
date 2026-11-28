@@ -32,6 +32,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ## Open items
 
+- Collecting phase: the user is still gathering tools and ideas. Save what they share; do not start building or ask for test video details until they say so.
 - Instagram automation: to be worked on. Needs the user's niche, audience, posts per week and goal. Goal: create, edit, post and automate videos. See `video-toolkit/instagram-automation.md`.
 - `docs/` does not cover anything added after the first version of the Claude toolkit.
 
@@ -39,6 +40,7 @@ Any agent working in this repository reads this file first and keeps it up to da
 
 ### 2026-11-29
 
+- Decision: collect all tools and ideas first, then start the work.
 - Added a sound design note (Openverse, Real SFX, earshot) to the video toolkit and the Instagram flow. This identifies the "realSFX" project: `Clipwing/skills`. Nothing was installed.
 - Added Openverse (openly licensed images and audio) to the website list and video toolkit.
 - Searched for a "realSFX" GitHub project and found none by that name. Waiting for a link.

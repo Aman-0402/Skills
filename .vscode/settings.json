@@ -25,7 +25,8 @@
         "titleBar.activeBackground": "#c175d1",
         "titleBar.activeForeground": "#15202b",
         "titleBar.inactiveBackground": "#c175d199",
-        "titleBar.inactiveForeground": "#15202b99"
+        "titleBar.inactiveForeground": "#15202b99",
+        "statusBar.inactiveBackground": "#c175d1"
     },
     "peacock.color": "#c175d1"
 }
